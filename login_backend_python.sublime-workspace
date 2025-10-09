@@ -1,0 +1,346 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"St",
+				"String"
+			],
+			[
+				"pa",
+				"pa\tpackage"
+			],
+			[
+				"pac",
+				"Package"
+			],
+			[
+				"p",
+				"print"
+			],
+			[
+				"S",
+				"System"
+			],
+			[
+				"emp",
+				"emp_data"
+			],
+			[
+				"f",
+				"for\tFor Loop"
+			],
+			[
+				"i",
+				"include"
+			],
+			[
+				"st",
+				"struct\tstruct"
+			],
+			[
+				"ne",
+				"nextLine"
+			],
+			[
+				"e",
+				"eligible"
+			],
+			[
+				"sy",
+				"sy\tsynchronized"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"ter",
+				"Preferences: Terminus Key Bindings"
+			],
+			[
+				"t",
+				"Terminus: Toggle Panel"
+			],
+			[
+				"insta",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 124.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/media/akash/New Volume/login_backend_python/login_backend_python"
+	],
+	"file_history":
+	[
+		"/home/akash/.gitconfig",
+		"/media/akash/New Volume/backend/untitled",
+		"/media/akash/New Volume/backend/.env",
+		"/home/akash/.bashrc",
+		"/media/akash/New Volume/moba/sos.dart",
+		"/media/akash/New Volume/backend/routes/auth.js",
+		"/media/akash/New Volume/backend/middleware/validation.js",
+		"/media/akash/New Volume/backend/middleware/auth.js",
+		"/media/akash/New Volume/backend/controllers/authController.js",
+		"/media/akash/New Volume/backend/routes/maps.js",
+		"/media/akash/New Volume/backend/controllers/mapController.js",
+		"/media/akash/New Volume/backend/models/Location.js",
+		"/home/akash/Downloads/New Empty File",
+		"/media/akash/New Volume/backend/models/User.js",
+		"/media/akash/New Volume/backend/server.js",
+		"/media/akash/New Volume/backend/package.json",
+		"/media/akash/New Volume/backend/config/database.js",
+		"/media/akash/New Volume/SpringBoot/Todo/src/main/java/project/todo/Todo/TodoApplicationController.java",
+		"/media/akash/New Volume/express/app.js",
+		"/home/akash/output.txt",
+		"/home/akash/input.txt",
+		"/media/akash/New Volume/java/exer.java",
+		"/media/akash/New Volume/java/index.html",
+		"/media/akash/New Volume/java/link.c",
+		"/media/akash/New Volume/java/demo.c",
+		"/media/akash/New Volume/java/demo.js",
+		"/media/akash/New Volume/java/VarPrint.java",
+		"/media/akash/New Volume/java/style.css",
+		"/etc/network/if-post-down.d/wireless-tools",
+		"/media/akash/New Volume/java/applet.html",
+		"/media/akash/New Volume/java/HelloSwing.class",
+		"/etc/netplan/01-network-manager-all.yaml",
+		"/media/akash/New Volume/New folder (2)/sharedfolder/New Empty File",
+		"/etc/systemd/timesyncd.conf",
+		"/media/akash/New Volume/C lang/DSA/bintree.c",
+		"/home/akash/Desktop/ids.txt",
+		"/usr/share/doc/NVIDIA_GLX-1.0/README.txt",
+		"/media/akash/New Volume/C lang/script.R",
+		"/media/akash/New Volume/C lang/poly.c",
+		"/home/akash/Downloads/README.md",
+		"/home/akash/Downloads/OFL.txt",
+		"/home/akash/Downloads/github-recovery-codes.txt",
+		"/media/akash/New Volume/C lang/bst_sdl.c",
+		"/media/akash/New Volume/shared/Cmd",
+		"/media/akash/New Volume/main.R",
+		"/home/akash/.bash_history",
+		"/etc/modprobe.d/nvidia-installer-disable-nouveau.conf",
+		"/usr/lib/modprobe.d/nvidia-installer-disable-nouveau.conf",
+		"/usr/share/nvidia/nvidia-modsign-crt-70785B65.der",
+		"/media/akash/New Volume/C lang/linklist.c",
+		"/media/akash/New Volume/shared/New Empty File",
+		"/media/akash/New Volume/java/main.java",
+		"/media/akash/New Volume/pyt/main.py",
+		"/media/akash/New Volume/java/main.class",
+		"/home/akash/.config/kitty/neovim.conf",
+		"/media/akash/New Volume/R programming/main.R",
+		"/etc/hosts",
+		"/media/akash/New Volume/full stack/campushub_6/app/reset-password/page.tsx",
+		"/media/akash/New Volume/full stack/campushub_6/app/api/register-user.ts",
+		"/media/akash/New Volume/New Empty File",
+		"/media/akash/New Volume/full stack/campushub_6/app/new-user-details/page.tsx",
+		"/media/akash/New Volume/full stack/campushub_6/app/register/page.tsx",
+		"/media/akash/New Volume/full stack/campushub_6/app/signup/page.tsx",
+		"/media/akash/New Volume/full stack/campushub_6/django_backend/users/views.py",
+		"/media/akash/New Volume/full stack/campushub_6/django_backend/accounts/views.py",
+		"/media/akash/New Volume/full stack/campushub_6/django_backend/accounts/urls.py",
+		"/media/akash/New Volume/full stack/campushub_6/django_backend/backend/urls.py",
+		"/media/akash/New Volume/full stack/campushub_6/app/api/register-user/route.ts",
+		"/media/akash/New Volume/full stack/campushub_6/django_backend/backend/settings.py",
+		"/media/akash/New Volume/full stack/campushub_6/django_backend/backend/views.py",
+		"/media/akash/New Volume/full stack/CampusHub_2/.env.local",
+		"/media/akash/New Volume/full stack/CampusHub_2/components/EventCard.tsx",
+		"/media/akash/New Volume/full stack/CampusHub_2/app/add-event/page.tsx",
+		"/media/akash/New Volume/full stack/CampusHub_2/app/login/page.tsx",
+		"/media/akash/New Volume/full stack/CampusHub_2/components/Header.tsx",
+		"/media/akash/New Volume/full stack/CampusHub_2/app/api/auth/[...nextauth]/route.ts",
+		"/media/akash/New Volume/full stack/CampusHub_2/backend/settings.py",
+		"/media/akash/New Volume/full stack/CampusHub_2/backend/urls.py",
+		"/media/akash/New Volume/full stack/CampusHub_2/events/urls.py",
+		"/media/akash/New Volume/full stack/CampusHub_2/events/views.py",
+		"/home/akash/.config/nvim/init.lua",
+		"/media/akash/New Volume/full stack/CampusHub_2/app/page.tsx",
+		"/media/akash/New Volume/full stack/CampusHub_2/app/dashboard/page.tsx",
+		"/media/akash/New Volume/full stack/CampusHub_2/components/StudentCard.tsx",
+		"/home/akash/Downloads/wireshark-4.4.6/INSTALL",
+		"/home/akash/.config/kitty/kitty.conf",
+		"/home/akash/.local/share/nvim/lazy/mason.nvim/tests/minimal_init.vim",
+		"/usr/local/bin/packettracer",
+		"/media/akash/New Volume/full stack/CampusHub_2/events/serializers.py",
+		"/media/akash/New Volume/full stack/CampusHub_2/db.sqlite3",
+		"/media/akash/New Volume/full stack/CampusHub_2/events/models.py",
+		"/media/akash/New Volume/full stack/CampusHub_2/lib/mongodb.ts",
+		"/media/akash/New Volume/full stack/CampusHub_2/models/Event.ts",
+		"/media/akash/New Volume/full stack/CampusHub_2/app/api/events/route.ts",
+		"/media/akash/New Volume/full stack/CampusHub_2/components/Aurora.tsx",
+		"/home/akash/.config/sublime-text/Packages/Terminus/Default.sublime-keymap",
+		"/home/akash/.config/sublime-text/Packages/User/Default (Linux).sublime-keymap",
+		"/media/akash/New Volume/full stack/CampusHub_2/app/providers.tsx",
+		"/media/akash/New Volume/full stack/campushub/.env.example",
+		"/media/akash/New Volume/full stack/campushub/app/layout.tsx",
+		"/media/akash/New Volume/full stack/campushub/app/providers.tsx",
+		"/media/akash/New Volume/full stack/campushub/app/page.tsx",
+		"/media/akash/New Volume/full stack/campushub/components/Header.tsx",
+		"/media/akash/New Volume/full stack/campushub/app/lib/auth.ts",
+		"/media/akash/New Volume/full stack/campushub/components/RequireAuth.tsx",
+		"/media/akash/New Volume/full stack/campushub/.env.local"
+	],
+	"find":
+	{
+		"height": 45.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 45.0
+	},
+	"input":
+	{
+		"height": 38.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.Terminus":
+	{
+		"height": 299.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "login_backend_python.sublime-project",
+	"replace":
+	{
+		"height": 86.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 220.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
